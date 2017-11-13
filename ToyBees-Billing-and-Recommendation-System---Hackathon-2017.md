@@ -60,4 +60,4 @@ All items are less than a dollar( $1 ). We have created a cart which checks for 
 
 **YOUTUBE VIDEO OF OUR PRESENTATION** 
 
-<video src="video.mp4"></video>
+<video src="video.mp4" width="320" height="200" controls preload></video>

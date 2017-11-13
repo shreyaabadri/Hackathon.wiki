@@ -2,10 +2,7 @@
 
 **Team : No-Brainers**
 
-**Team Members : Shreyaa Sridhar**
-               **Navya Battu**
-               **Harika Adivanne**
-               **Sulochana Rani Mulpuri**
+**Team Members : Shreyaa Sridhar, Navya Battu, Harika Adivanne, Sulochana Rani Mulpuri**
 
 **Problem statement:**
 

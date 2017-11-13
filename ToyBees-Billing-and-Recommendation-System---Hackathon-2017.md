@@ -74,6 +74,9 @@ All items are less than a dollar( $1 ). We have created a cart which checks for 
 
 **SOURCE CODE LINK** - [ToyBees Billing and Rcommendation System Source Code](https://github.com/shreyaabadri/Hackathon/blob/master/Code.zip)
 
+**PRESENTATION LINK** -[ToyBees Billing and Recommendation System Presentation](https://github.com/shreyaabadri/Hackathon/blob/master/ToyBees%20Billing%20%26%20Recommendation%20Sytem.pptx)
+
+
 **YOUTUBE VIDEO OF OUR PRESENTATION** 
 
 https://youtu.be/Mn_hHdqJKVE

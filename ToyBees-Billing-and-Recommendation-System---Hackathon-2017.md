@@ -32,32 +32,43 @@ All items are less than a dollar( $1 ). We have created a cart which checks for 
 
 **LOGIN PAGE**
 
-<img src="
+<img src="https://github.com/shreyaabadri/Hackathon/blob/master/Login.jpeg">
 
 **REGISTER PAGE**
 
-<img src=" 
+<img src="https://github.com/shreyaabadri/Hackathon/blob/master/Registration.jpeg"> 
+
+**MAIN PAGE**
+
+<img src="https://github.com/shreyaabadri/Hackathon/blob/master/Main%20page.jpeg">
 
 **TOY BUCKETS**
 
 **1. HOME BUCKET**
 
-<img src=" 
+<img src="https://github.com/shreyaabadri/Hackathon/blob/master/toys.jpeg"> 
 
 **2. AGE 0-4 BUCKET**
 
-<img src=" 
+<img src="https://github.com/shreyaabadri/Hackathon/blob/master/age%20below%204.jpeg"> 
 
 **3. AGE 5-10 BUCKET**
 
-<img src=" 
+<img src="https://github.com/shreyaabadri/Hackathon/blob/master/age%20below%2010.jpeg"> 
 
 **4. AGE 11-15 BUCKET**
 
-<img src=" 
+<img src="https://github.com/shreyaabadri/Hackathon/blob/master/age%20below%2015.jpeg"> 
 
-**SOURCE CODE LINK** - 
+**CART** 
+
+<img src="https://github.com/shreyaabadri/Hackathon/blob/master/Cart.jpeg">
+
+
+**SOURCE CODE LINK** - [ToyBees Billing and Rcommendation System Source Code](https://github.com/shreyaabadri/Hackathon/blob/master/Code.zip)
 
 **YOUTUBE VIDEO OF OUR PRESENTATION** 
 
-<video src="video.mp4" width="320" height="200" controls preload></video>
+https://youtu.be/Mn_hHdqJKVE
+
+<video src="https://github.com/shreyaabadri/Hackathon/blob/master/video.mp4" width="320" height="200" controls preload></video>
